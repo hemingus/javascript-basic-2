@@ -258,3 +258,5 @@ console.log(smiley(false));
 console.log(smiley("Yayaya"));
 console.log(smiley(24));
 console.log(smiley(new String("Hello")));
+
+console.log("<- Assignment Complete ->");
