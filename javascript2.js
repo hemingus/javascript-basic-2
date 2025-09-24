@@ -161,16 +161,29 @@ Ekstra utfordring: Lag et nytt array som kun inkluderer elementer som inneholder
 ******************************************************************************/
 
 // Skriv koden for oppgave 6 her
-console.log(items);
-console.log(items.shift([2]));
 
+// steg 1
+console.log("Steg 1")
+items.shift();
 console.log(items);
+
+// steg 2
+console.log("Steg 2")
 items[items.indexOf("Viskelær")] = "Linjal";
 console.log(items);
+
+// steg 3
+console.log("Steg 3")
 items.splice(0, 2, "Markeringspenn");
 console.log(items);
+
+// steg 4
+console.log("Steg 4")
 const enkelt_string = items.join(" | ");
 console.log(enkelt_string);
+
+// Ekstra
+console.log("Ekstra")
 const newArray = items.filter(elem => elem.includes("e"));
 console.log(newArray);
 
